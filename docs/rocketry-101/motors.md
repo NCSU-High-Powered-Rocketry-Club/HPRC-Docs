@@ -11,7 +11,7 @@ There are multiple manufacturers of amateur rocket motors. You might be familiar
 Aerotech is the largest mid- and high-powered rocket motor manufacturer. They produce motors all the way from B to O class motors with the low-powered motors being sold under the Quest brand. Aerotech is HPRC's preferred motor manufacturer. 
 
 ### Cesaroni
-Cesaroni is another larger manufacturer of rocket motors. The produce motors from E to O class. After some reliablity issues, the club now only buys Cesaroni motors if absolutely necessary. 
+Cesaroni is another larger manufacturer of rocket motors. The produce motors from E to O class. After some reliability issues, the club now only buys Cesaroni motors if absolutely necessary. 
 
 ### Loki Research
 Loki Research is a smaller manufacturer producing G to N class motors. They are known for high reliability and beautiful, vibrant flames. Importantly, they have motors all the way through J class motors that will ship with no hazmat charge. 
