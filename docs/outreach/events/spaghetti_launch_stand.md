@@ -1,6 +1,6 @@
 # Spaghetti launch stand
 
-The spaghetti launch stand event is a new event as of 2025 and is always paired with a presentation. After presenting you will have the students compete to make the tallest launch stand out of spagetti straws and marshmallows. 
+The spaghetti launch stand event is a new event as of 2025 and is always paired with a presentation. After presenting you will have the students compete to make the tallest launch stand out of spaghetti straws and marshmallows. 
 
 This event is paired with a [presentation](presentations.md) that can be found the in Outreach Drive. 
 

@@ -5,7 +5,7 @@ Straw rockets are rockets made from a rolled tube of paper and taped to form a b
 
 ## Items needed
 
-**Reqired:**
+**required:**
 
 - Straw Rocket templates
 - Scissors (at least 8 pairs)

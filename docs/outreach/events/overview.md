@@ -5,9 +5,9 @@ Our club runs a variety of different event types in outreach. This page document
 
 # Bottle rockets
 
-Bottle rockets is another very fun event we run. This event is most frequently run at outdoor locations often freeflowing in parks or museums. It can however be paired with a presentation as well. 
+Bottle rockets is another very fun event we run. This event is most frequently run at outdoor locations often free flowing in parks or museums. It can however be paired with a presentation as well. 
 
-## Iems needed
+## Items needed
 
 - 2 liter soda bottles
 - Air compressor
