@@ -4,7 +4,7 @@ The electrical system behind Airbrakes is the backbone to its reliability and si
 
 ## Design Goals
 
-There are certain design goals we laid out which we've rigrously pursued:
+There are certain design goals we laid out which we've rigorously pursued:
 
 1. **Minimalism**: Having as few components as possible means less things can go wrong.
 2. **Modularity**: Can I take this electrical system and slap it on another rocket? The answer must be "Yes".

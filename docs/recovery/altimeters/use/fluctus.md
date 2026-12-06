@@ -1,6 +1,6 @@
 # Fluctus
 
-The Silicdyne Fluctus is a newer altimeter option combining a deploymening altimeter and tracker, with a focus on live telemetry capabilities. 
+The Silicdyne Fluctus is a newer altimeter option combining a deployment altimeter and tracker, with a focus on live telemetry capabilities. 
 
 ---
 *Created by Aidan M.*

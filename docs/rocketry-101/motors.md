@@ -91,7 +91,7 @@ After having successfully obtained a Tripoli L2 certification, members are allow
 
 For solids, TRA members have made sugar motors, also known as rocket candy, as well as APCP motors. 
 
-Both hybrids and liquids are required by the Tripoli Unified Safety Code to use nitrous oxide as the oxidizer. From there, hydrids use some sort of solid fuel, which can even be 3D printing filament. Liquids are required to use either isopropanol, ethanol, or other hydrocarbons containing at least 70% isopropanol or ethanol. The fuel is not permitted to be hypergolic (hypergolics are propellants that will combust spontaneously upon contact) or pyrophoric (any substance that ignites spontaneously upon contact in air below 130 degrees Fahrenheit).
+Both hybrids and liquids are required by the Tripoli Unified Safety Code to use nitrous oxide as the oxidizer. From there, hybrids use some sort of solid fuel, which can even be 3D printing filament. Liquids are required to use either isopropanol, ethanol, or other hydrocarbons containing at least 70% isopropanol or ethanol. The fuel is not permitted to be hypergolic (hypergolic propellants are propellants that will combust spontaneously upon contact) or pyrophoric (any substance that ignites spontaneously upon contact in air below 130 degrees Fahrenheit).
 
 
 *Created by Mads G.*

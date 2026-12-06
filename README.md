@@ -26,6 +26,29 @@ The check scans entire Markdown (`.md`) files changed in the pull request, inclu
 
 If a correctly spelled technical term, name, or acronym is flagged, add it to the `words` list in [`cspell.json`](cspell.json). Keep existing entries and add the new term as a quoted string separated by a comma. Only add legitimate terms; fix actual typos in the document.
 
+#### Check spelling while editing in VS Code
+
+Install the optional [Code Spell Checker extension by Street Side Software](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker) to review spelling before pushing a commit:
+
+1. Open VS Code's **Extensions** panel (`Ctrl+Shift+X` on Windows/Linux or `Cmd+Shift+X` on macOS).
+2. Search for **Code Spell Checker** (`streetsidesoftware.code-spell-checker`) and select **Install**.
+3. Open this repository's root folder in VS Code, so the extension can read the shared `cspell.json` configuration automatically.
+4. Open a Markdown file. The extension underlines unrecognized words as you edit.
+
+To review a flagged word, place the cursor on it and press `Ctrl+.` on Windows/Linux or `Cmd+.` on macOS to open **Quick Fix**:
+
+- **Actual typo:** choose the correct spelling from the suggestions, or edit the word yourself.
+- **Intentional name or technical term:** choose the option to add the word to the project dictionary. Verify that it updates the `words` list in the repository's `cspell.json`. If the menu does not offer that destination, add the word to that file directly.
+
+You can also review flagged words together in the **Spell Checker** panel:
+
+1. Open **View → Command Palette → Open Spell Checker Issues Panel**.
+2. Review the listed spelling issues and select an occurrence to jump to its location in the document.
+3. Correct actual typos in the editor using **Quick Fix** or a manual edit.
+4. Review the remaining issues as the list updates after your edits.
+
+Save and review the document and dictionary changes, then include both in your commit. Use the project dictionary rather than a personal/global dictionary: personal settings do not reach GitHub Actions or other contributors. Once a term is accepted in `cspell.json`, it is recognized throughout the project.
+
 ### Run the docs locally
 
 ```bash
