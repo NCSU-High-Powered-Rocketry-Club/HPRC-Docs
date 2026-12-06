@@ -49,7 +49,7 @@ Have you ever wanted to desolder an entire column of headers on a Raspberry Pi? 
 2. [Hot Air Rework Station](tools_and_materials.md#hot-air-rework-station)
 3. [Tweezers](tools_and_materials.md#tweezers)
 4. [Solder Sucker](tools_and_materials.md#solder-sucker)
-5. Safety glasses: There will be plastic travelling at high velocities, so make sure to protect your eyes.
+5. Safety glasses: There will be plastic traveling at high velocities, so make sure to protect your eyes.
 
 **Optional:**
 
