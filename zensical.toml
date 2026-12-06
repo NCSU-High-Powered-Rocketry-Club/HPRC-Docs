@@ -89,6 +89,12 @@ nav = [
     { "Electronics" = "payload/electronics.md" },
     { "Software" = "payload/software.md" },
   ]},
+  { "Outreach" = [
+    { "Overview" = "outreach/overview.md" },
+    { "Straw Rockets" = "outreach/events/straw_rockets.md" },
+    { "Spaghetti launch stands" = "outreach/events/spaghetti_launch_stand.md" },
+    { "Presentations" = "outreach/events/presentations.md" },
+  ]},
   { "FIRM" = [
     { "Overview" = "firm/firm.md" },
     { "Contributing to FIRM" = "firm/firm_contributing_overview.md" },
