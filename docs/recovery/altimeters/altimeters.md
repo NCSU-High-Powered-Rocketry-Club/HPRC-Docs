@@ -27,7 +27,7 @@ The common deployment scheme for altimeters is firing a charge at apogee to depl
 
 
 ### Switches
-Power switches are used for basically all electronics in rocketry and are always used with altimeters. It is essential to be able to control the power of the altimeters without disassembling the rocket, meaning an externally accessable switch is necessary. 
+Power switches are used for basically all electronics in rocketry and are always used with altimeters. It is essential to be able to control the power of the altimeters without disassembling the rocket, meaning an externally accessible switch is necessary. 
 
 Some altimeters such as the StratologgerCF and the EasyMini have a built in switch which allows for direct wiring of the switch to the altimeter, however some do not have this feature. In that case you must wire the switch in series with the power source. When designing a rocket's avionics bay, it is always important to ensure that the altimeters will be capable of remaining powered off during the assembly of the rocket. It is always necessary to keep the altimeters disconnected from power if they are attached to live charges until the rocket is vertical on the launch pad. More info on the safety of altimeters can be found [here]()
 
@@ -45,7 +45,7 @@ The tried and true method. This is the simplest switch you can use as it require
 Always leave the wires taped to the outside of the rocket so you are still able to disarm.
 
 #### Wifi Switches
-Wifi switches are found on many Eggtimer altimeters and allow for arming of the device using your phone. This can be convient however it is still always recommended to use a physical switch as well. The altimeter is still receiving power before it is armed with the wifi switch and thus can be considered a hazard. Despite this, Tripoli and NAR consider WiFi switches sufficient disarming and do not require a physical. It is up to your personal disgression, but physical switches are always used by the club.
+Wifi switches are found on many Eggtimer altimeters and allow for arming of the device using your phone. This can be convenient however it is still always recommended to use a physical switch as well. The altimeter is still receiving power before it is armed with the wifi switch and thus can be considered a hazard. Despite this, Tripoli and NAR consider WiFi switches sufficient disarming and do not require a physical. It is up to your personal digression, but physical switches are always used by the club.
 
 
 

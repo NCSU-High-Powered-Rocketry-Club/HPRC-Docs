@@ -6,7 +6,7 @@ As one of the lowest priced COTS Altimeter-Tracker combo for hobby rocketry, the
 
 Like all Eggtimer products, the device come unassembled, requiring the user to solder all components. Quasar assembly [guide](https://eggtimerrocketry.com/eggtimer-quasar-support/){target=_blank}.
 
-![An image of all of the Eggtimer Quasar G3 parts, dissassembled and unsoldered.](../imgs/quasar-parts-g3-disassembled.jpg)
+![An image of all of the Eggtimer Quasar G3 parts, disassembled and unsoldered.](../imgs/quasar-parts-g3-disassembled.jpg)
 
 The Quasar does not have a built in physical power switch. Instead it comes with the WiFi module which has a *WiFi switch*, meaning you can arm and disable the altimeter without needing to turn or press a physical switch. Rocketry associations like TRA and NAR do consider this switch sufficient for safety purposes, but some (including Tacho Lycos) prefer an additional physical switch for an additional level of safety. Since there are no terminal blocks for a physical switch, it is necessary to solder your physical switch in series with your battery connector.
 
@@ -48,7 +48,7 @@ More details to come.
 ## Quick Guide
 Quick checklist for Quasar on the pad
 
-1. Ensure all personelle are wearing safety glasses
+1. Ensure all personnel are wearing safety glasses
 2. Power on the Quasar with a physical switch (if applicable)
 3. Connect to the Quasar WiFi on a phone or computer
 4. Go to [194.168.4.1](https://194.168.4.1){target=_blank} in your browser

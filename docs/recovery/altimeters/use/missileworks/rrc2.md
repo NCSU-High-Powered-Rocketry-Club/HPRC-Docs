@@ -1,5 +1,5 @@
 # RRC2+
 
-Placeholder content for the MissleWorks RRC2+ guide.
+Placeholder content for the MissileWorks RRC2+ guide.
 
 More details to come.
